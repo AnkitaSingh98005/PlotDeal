@@ -1,0 +1,20 @@
+[
+  {
+    "id": "fav-001",
+    "userId": "user-002",
+    "plotId": "plot-001",
+    "createdAt": "2025-02-16T12:00:00.000Z"
+  },
+  {
+    "id": "fav-002",
+    "userId": "user-002",
+    "plotId": "plot-005",
+    "createdAt": "2025-02-25T18:30:00.000Z"
+  },
+  {
+    "id": "fav-003",
+    "userId": "user-003",
+    "plotId": "plot-003",
+    "createdAt": "2025-02-21T10:15:00.000Z"
+  }
+]

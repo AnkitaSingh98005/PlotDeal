@@ -1,0 +1,44 @@
+[
+  {
+    "id": "req-001",
+    "buyerId": "user-002",
+    "title": "Residential plot in Noida",
+    "description": "Looking for a 150-250 sqyd residential plot in Sector 62 or nearby areas. Budget up to 1 crore.",
+    "city": "Noida",
+    "area": "Sector 62",
+    "minBudget": 5000000,
+    "maxBudget": 10000000,
+    "minSize": 150,
+    "maxSize": 250,
+    "unit": "sqyd",
+    "propertyType": "residential",
+    "facing": "east",
+    "status": "open",
+    "responses": [
+      {
+        "dealerId": "dealer-001",
+        "message": "I have a matching plot in Sector 62 - 200 sqyd, east facing at 85 lakhs.",
+        "createdAt": "2025-02-19T10:00:00.000Z"
+      }
+    ],
+    "createdAt": "2025-02-17T09:00:00.000Z"
+  },
+  {
+    "id": "req-002",
+    "buyerId": "user-003",
+    "title": "Commercial plot on highway",
+    "description": "Need commercial land on main highway in Gurugram for fuel station. Budget 2-3 crore.",
+    "city": "Gurugram",
+    "area": "Sohna Road",
+    "minBudget": 20000000,
+    "maxBudget": 30000000,
+    "minSize": 400,
+    "maxSize": 600,
+    "unit": "sqyd",
+    "propertyType": "commercial",
+    "facing": null,
+    "status": "open",
+    "responses": [],
+    "createdAt": "2025-02-22T15:30:00.000Z"
+  }
+]

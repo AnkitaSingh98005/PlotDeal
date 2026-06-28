@@ -1,0 +1,62 @@
+[
+  {
+    "id": "user-001",
+    "name": "Admin User",
+    "email": "admin@plotdeal.com",
+    "password": "$2a$10$rTFEPFiKdNPSi/8HI0RRa.20JmARiqNqZOnP3F5j8i1YBcgHjghNi",
+    "phone": "9876543210",
+    "role": "admin",
+    "isVerified": true,
+    "createdAt": "2025-01-15T10:00:00.000Z"
+  },
+  {
+    "id": "user-002",
+    "name": "Rahul Sharma",
+    "email": "rahul@email.com",
+    "password": "$2a$10$TqZA9x2jJTkUtoFTGSnY.ee1TTwX52gWXLxpajuySTlCYCVWd6mZi",
+    "phone": "9876543211",
+    "role": "buyer",
+    "isVerified": true,
+    "createdAt": "2025-02-01T08:30:00.000Z"
+  },
+  {
+    "id": "user-003",
+    "name": "Priya Patel",
+    "email": "priya@email.com",
+    "password": "$2a$10$tMAZP8.c8KaTIueSJfqUXOt9P/6TwPLLBeL21piASGDEIHnsenMFi",
+    "phone": "9876543212",
+    "role": "buyer",
+    "isVerified": true,
+    "createdAt": "2025-02-10T14:20:00.000Z"
+  },
+  {
+    "id": "user-004",
+    "name": "Vikram Singh",
+    "email": "vikram@plots.com",
+    "password": "$2a$10$WXYE/3jQWrjP4vEU4piOreapqL52abyzXBWu1FwbPSYncPv2A4WLu",
+    "phone": "9876543213",
+    "role": "dealer",
+    "isVerified": true,
+    "createdAt": "2025-01-20T09:00:00.000Z"
+  },
+  {
+    "id": "user-005",
+    "name": "Anita Desai",
+    "email": "anita@lands.com",
+    "password": "$2a$10$QZKLObT9n.HqYbEOgXajgeGiPkocIWtMF5u5yV7vxm699NdF/Wx/m",
+    "phone": "9876543214",
+    "role": "dealer",
+    "isVerified": true,
+    "createdAt": "2025-01-25T11:45:00.000Z"
+  },
+  {
+    "id": "user-006",
+    "name": "Suresh Kumar",
+    "email": "suresh@plots.com",
+    "password": "$2a$10$.tIYU86HZWyf4sga3sHB3ubeA3lwHRjdRie9NYWGem1a.ZeQB3lju",
+    "phone": "9876543215",
+    "role": "dealer",
+    "isVerified": false,
+    "createdAt": "2025-03-01T16:00:00.000Z"
+  }
+]

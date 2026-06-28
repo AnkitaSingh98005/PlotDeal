@@ -1,0 +1,35 @@
+[
+  {
+    "id": "inquiry-001",
+    "plotId": "plot-001",
+    "buyerId": "user-002",
+    "dealerId": "dealer-001",
+    "message": "I am interested in this plot. Is the price negotiable? Can I visit this weekend?",
+    "status": "open",
+    "response": null,
+    "createdAt": "2025-02-18T10:00:00.000Z",
+    "respondedAt": null
+  },
+  {
+    "id": "inquiry-002",
+    "plotId": "plot-003",
+    "buyerId": "user-003",
+    "dealerId": "dealer-002",
+    "message": "Looking for agricultural land for farming. Please share more details about water availability.",
+    "status": "responded",
+    "response": "Yes, borewell is available with 2 HP motor. Water table is good. Happy to arrange a site visit.",
+    "createdAt": "2025-02-20T14:30:00.000Z",
+    "respondedAt": "2025-02-21T09:00:00.000Z"
+  },
+  {
+    "id": "inquiry-003",
+    "plotId": "plot-005",
+    "buyerId": "user-002",
+    "dealerId": "dealer-002",
+    "message": "Is this plot still available? What are the society maintenance charges?",
+    "status": "open",
+    "response": null,
+    "createdAt": "2025-03-02T11:15:00.000Z",
+    "respondedAt": null
+  }
+]

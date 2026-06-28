@@ -1,0 +1,216 @@
+[
+  {
+    "id": "plot-001",
+    "title": "Premium Residential Plot in Sector 62",
+    "description": "East-facing residential plot in a gated society with 24m road access. Clear title, all documents available. Ideal for villa construction.",
+    "price": 8500000,
+    "size": 200,
+    "unit": "sqyd",
+    "city": "Noida",
+    "area": "Sector 62",
+    "village": "Bhangel",
+    "landmark": "Near Fortis Hospital",
+    "address": "Plot 45, Sector 62, Noida, UP 201301",
+    "latitude": 28.6245,
+    "longitude": 77.3721,
+    "facing": "east",
+    "roadWidth": 24,
+    "propertyType": "residential",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "registry",
+      "mutation",
+      "noc"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800",
+      "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800"
+    ],
+    "dealerId": "dealer-001",
+    "isVerified": true,
+    "status": "approved",
+    "createdAt": "2025-02-05T10:00:00.000Z"
+  },
+  {
+    "id": "plot-002",
+    "title": "Commercial Plot on Main Highway",
+    "description": "High visibility commercial plot on NH-48. Perfect for showroom, warehouse or fuel station. 40ft road frontage.",
+    "price": 25000000,
+    "size": 500,
+    "unit": "sqyd",
+    "city": "Gurugram",
+    "area": "Sohna Road",
+    "village": "Badshahpur",
+    "landmark": "Opposite Metro Station",
+    "address": "Km 12, Sohna Road, Gurugram, Haryana",
+    "latitude": 28.4089,
+    "longitude": 77.0418,
+    "facing": "north",
+    "roadWidth": 40,
+    "propertyType": "commercial",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "registry",
+      "approved_map"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800"
+    ],
+    "dealerId": "dealer-001",
+    "isVerified": true,
+    "status": "approved",
+    "createdAt": "2025-02-10T14:30:00.000Z"
+  },
+  {
+    "id": "plot-003",
+    "title": "Agricultural Land Near Lake",
+    "description": "Fertile agricultural land with water connection. Suitable for farming or farmhouse development. Peaceful surroundings.",
+    "price": 3200000,
+    "size": 1,
+    "unit": "acre",
+    "city": "Hyderabad",
+    "area": "Shamshabad",
+    "village": "Mamidipally",
+    "landmark": "Near Shamshabad Airport",
+    "address": "Survey No. 234, Mamidipally, Shamshabad",
+    "latitude": 17.2403,
+    "longitude": 78.4294,
+    "facing": "south",
+    "roadWidth": 18,
+    "propertyType": "agricultural",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "patta",
+      "encumbrance_certificate"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"
+    ],
+    "dealerId": "dealer-002",
+    "isVerified": true,
+    "status": "approved",
+    "createdAt": "2025-02-15T09:15:00.000Z"
+  },
+  {
+    "id": "plot-004",
+    "title": "Affordable Plot in Developing Area",
+    "description": "Budget-friendly residential plot in fast-developing locality. Good investment opportunity with upcoming metro connectivity.",
+    "price": 1800000,
+    "size": 120,
+    "unit": "sqyd",
+    "city": "Noida",
+    "area": "Sector 150",
+    "village": "Salarpur",
+    "landmark": "Near Noida Expressway",
+    "address": "Block C, Sector 150, Noida",
+    "latitude": 28.4744,
+    "longitude": 77.504,
+    "facing": "north-east",
+    "roadWidth": 12,
+    "propertyType": "residential",
+    "ownershipType": "leasehold",
+    "documentsAvailable": [
+      "allotment_letter"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"
+    ],
+    "dealerId": "dealer-001",
+    "isVerified": false,
+    "status": "approved",
+    "createdAt": "2025-02-20T11:00:00.000Z"
+  },
+  {
+    "id": "plot-005",
+    "title": "Corner Plot in Gated Community",
+    "description": "Premium corner plot with extra land. West facing with park view. All amenities within society.",
+    "price": 12000000,
+    "size": 300,
+    "unit": "sqyd",
+    "city": "Hyderabad",
+    "area": "Gachibowli",
+    "village": "Nanakramguda",
+    "landmark": "Near Wipro Campus",
+    "address": "Villa Plot 12, Gachibowli, Hyderabad",
+    "latitude": 17.4401,
+    "longitude": 78.3489,
+    "facing": "west",
+    "roadWidth": 30,
+    "propertyType": "residential",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "registry",
+      "mutation",
+      "noc",
+      "approved_map"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"
+    ],
+    "dealerId": "dealer-002",
+    "isVerified": true,
+    "status": "approved",
+    "createdAt": "2025-02-25T16:45:00.000Z"
+  },
+  {
+    "id": "plot-006",
+    "title": "Industrial Plot in IT Corridor",
+    "description": "Ready for industrial setup. Power and water connection available. Close to major IT parks.",
+    "price": 15000000,
+    "size": 2500,
+    "unit": "sqft",
+    "city": "Bangalore",
+    "area": "Whitefield",
+    "village": "Hoodi",
+    "landmark": "Near ITPL",
+    "address": "Plot 78, Industrial Area, Whitefield",
+    "latitude": 12.9698,
+    "longitude": 77.75,
+    "facing": "south-east",
+    "roadWidth": 60,
+    "propertyType": "industrial",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "registry",
+      "conversion_certificate"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1582407947305-fd86fe028716?w=800"
+    ],
+    "dealerId": "dealer-003",
+    "isVerified": false,
+    "status": "approved",
+    "createdAt": "2025-03-05T10:30:00.000Z"
+  },
+  {
+    "id": "plot-007",
+    "title": "Farmhouse Plot with Orchard",
+    "description": "Scenic farmhouse plot with existing fruit trees. Ideal weekend retreat. Borewell and electricity available.",
+    "price": 5500000,
+    "size": 0.5,
+    "unit": "acre",
+    "city": "Gurugram",
+    "area": "Manesar",
+    "village": "Dharuhera",
+    "landmark": "Near Manesar Toll Plaza",
+    "address": "Farm Plot 3, Dharuhera Road, Manesar",
+    "latitude": 28.367,
+    "longitude": 76.957,
+    "facing": "north-west",
+    "roadWidth": 20,
+    "propertyType": "agricultural",
+    "ownershipType": "freehold",
+    "documentsAvailable": [
+      "patta",
+      "registry"
+    ],
+    "images": [
+      "https://images.unsplash.com/photo-1416339306562-f3d12fefd36f?w=800"
+    ],
+    "dealerId": "dealer-001",
+    "isVerified": true,
+    "status": "approved",
+    "createdAt": "2025-03-01T08:00:00.000Z"
+  }
+]
